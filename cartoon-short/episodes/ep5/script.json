@@ -1,0 +1,81 @@
+{
+ "title": "Study Showdown",
+ "voices": {
+  "N": "bf_emma",
+  "D": "bm_george"
+ },
+ "lines": [
+  [
+   "g1",
+   "D",
+   0.35,
+   "Welcome to Study Showdown! Two identical twins. One passage. Two ways to study!"
+  ],
+  [
+   "n1",
+   "N",
+   0.5,
+   "In 2006, two psychologists ran an experiment a lot like this."
+  ],
+  [
+   "n2",
+   "N",
+   0.3,
+   "Team Jamie read the passage four times."
+  ],
+  [
+   "n3",
+   "N",
+   0.3,
+   "Team Jordan read it once, then quizzed themselves three times."
+  ],
+  [
+   "g2",
+   "D",
+   0.5,
+   "Round one! A pop quiz, five minutes later!"
+  ],
+  [
+   "n4",
+   "N",
+   0.35,
+   "The re-readers won."
+  ],
+  [
+   "n5",
+   "N",
+   0.3,
+   "For about five minutes."
+  ],
+  [
+   "g3",
+   "D",
+   0.6,
+   "Round two! Same quiz... one week later!"
+  ],
+  [
+   "n6",
+   "N",
+   0.4,
+   "A week later, the quiz group remembered sixty-one percent. The re-readers? Forty."
+  ],
+  [
+   "n7",
+   "N",
+   0.5,
+   "Re-reading feels like learning. Quizzing yourself actually is."
+  ],
+  [
+   "g4",
+   "D",
+   0.45,
+   "So upload your lecture, and I'll turn it into an Anki deck to quiz yourself with. Every week is showdown week!"
+  ],
+  [
+   "end",
+   "N",
+   0.5,
+   "Synaptic Recall. Turn your lectures into stories and Anki decks."
+  ]
+ ]
+}

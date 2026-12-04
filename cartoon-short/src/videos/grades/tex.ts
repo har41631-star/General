@@ -253,7 +253,7 @@ export const factTex = (label: string) => ctex(`fact${label}`, 512, 256, (g) => 
 
 // ---------------- the Synaptic Recall app (replica of the upload page) ----------------
 /** state: 0 = empty upload page, 1 = lecture file dropped in, 2 = story + Anki deck ready */
-export const appTex = (state: 0 | 1 | 2) => ctex(`app${state}`, 1600, 1000, (g) => {
+export const appTex = (state: 0 | 1 | 2, file = "Lecture_07_Glycolysis.pdf") => ctex(`app${state}${file}`, 1600, 1000, (g) => {
   const W = 1600, H = 1000;
   g.fillStyle = "#171717"; g.fillRect(0, 0, W, H);
   // sidebar
@@ -292,7 +292,7 @@ export const appTex = (state: 0 | 1 | 2) => ctex(`app${state}`, 1600, 1000, (g) 
   } else if (state === 1) {
     g.fillStyle = "#232323"; rr(g, 700, 470, 510, 120, 18); g.fill(); g.strokeStyle = "#444"; g.stroke();
     g.fillStyle = "#d9534f"; rr(g, 725, 492, 60, 76, 8); g.fill(); text(g, "PDF", 755, 530, 20, "#fff", 700, FONT.ui);
-    text(g, "Lecture_07_Glycolysis.pdf", 810, 515, 26, "#f2f2f2", 600, FONT.ui, "left");
+    text(g, file, 810, 515, 26, "#f2f2f2", 600, FONT.ui, "left");
     g.fillStyle = "#333"; rr(g, 810, 548, 370, 14, 7); g.fill();
     g.fillStyle = "#e5478f"; rr(g, 810, 548, 250, 14, 7); g.fill();
     text(g, "Making your story and Anki deck…", 955, 680, 30, "#bbbbbb", 500, FONT.ui);

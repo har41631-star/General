@@ -9,3 +9,9 @@ __pycache__/
 !out/grades_short_1080.mp4
 !out/grades_short_1080_novoice.mp4
 grades/audio/
+episodes/*/audio/
+!out/ep1_1080.mp4
+!out/ep2_1080.mp4
+!out/ep3_1080.mp4
+!out/ep4_1080.mp4
+!out/ep5_1080.mp4

@@ -1,0 +1,87 @@
+{
+ "title": "The Firehose",
+ "voices": {
+  "N": "af_heart",
+  "D": "bm_george"
+ },
+ "lines": [
+  [
+   "h1",
+   "N",
+   0.35,
+   "There's an old saying about hard schools: getting an education there is like drinking from a firehose."
+  ],
+  [
+   "h2",
+   "N",
+   0.5,
+   "Med school took that literally."
+  ],
+  [
+   "s1",
+   "N",
+   0.7,
+   "Week one: anatomy, biochem, and physiology, all at once."
+  ],
+  [
+   "s2",
+   "N",
+   0.3,
+   "Sam tried to drink all of it, every Sunday night."
+  ],
+  [
+   "s3",
+   "N",
+   0.35,
+   "By Monday, it had all washed right back out."
+  ],
+  [
+   "a1",
+   "N",
+   0.6,
+   "His lab partner Ana had a different plan. One cup at a time."
+  ],
+  [
+   "a2",
+   "N",
+   0.3,
+   "After every lecture, she dropped it into Synaptic Recall and got an Anki deck."
+  ],
+  [
+   "a3",
+   "N",
+   0.3,
+   "Then fifteen minutes of cards a day. Sip. Sip. Sip."
+  ],
+  [
+   "d1",
+   "D",
+   0.4,
+   "Nobody can drink a firehose. But anybody can drink one cup a day!"
+  ],
+  [
+   "r1",
+   "N",
+   0.5,
+   "By finals, Ana had worked through the whole ocean, one cup at a time."
+  ],
+  [
+   "r2",
+   "N",
+   0.3,
+   "Sam was still soaking wet."
+  ],
+  [
+   "r3",
+   "N",
+   0.5,
+   "So turn the firehose into a water fountain."
+  ],
+  [
+   "end",
+   "N",
+   0.5,
+   "Synaptic Recall. Turn your lectures into stories and Anki decks."
+  ]
+ ]
+}

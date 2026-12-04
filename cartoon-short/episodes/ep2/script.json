@@ -1,0 +1,105 @@
+{
+ "title": "The Roof That Invented the Memory Palace",
+ "voices": {
+  "N": "am_michael",
+  "D": "bm_george"
+ },
+ "lines": [
+  [
+   "h1",
+   "N",
+   0.35,
+   "Two and a half thousand years ago, a poet got paid half his fee..."
+  ],
+  [
+   "h2",
+   "N",
+   0.3,
+   "and it saved his life."
+  ],
+  [
+   "s1",
+   "N",
+   0.55,
+   "His name was Simonides. A rich man named Scopas hired him to perform at a huge banquet."
+  ],
+  [
+   "s2",
+   "N",
+   0.3,
+   "But Simonides spent half the poem praising two gods, the twins Castor and Pollux."
+  ],
+  [
+   "s3",
+   "N",
+   0.4,
+   "So Scopas paid him half. Go ask the twins for the rest."
+  ],
+  [
+   "c1",
+   "N",
+   0.5,
+   "A moment later, a servant whispers: two young men are waiting outside to see him."
+  ],
+  [
+   "c2",
+   "N",
+   0.35,
+   "Simonides steps out. Nobody's there."
+  ],
+  [
+   "c3",
+   "N",
+   0.45,
+   "And behind him... the whole roof comes down."
+  ],
+  [
+   "c4",
+   "N",
+   0.8,
+   "Luckily, the twins had paid him after all."
+  ],
+  [
+   "m1",
+   "N",
+   0.55,
+   "The families needed to know who had been inside. Simonides could tell them."
+  ],
+  [
+   "m2",
+   "N",
+   0.25,
+   "He remembered exactly where every guest had been sitting."
+  ],
+  [
+   "m3",
+   "N",
+   0.45,
+   "According to Cicero, that's how the memory palace was born. Your brain loves places, pictures, and stories."
+  ],
+  [
+   "m4",
+   "N",
+   0.3,
+   "Lists? Not so much."
+  ],
+  [
+   "d1",
+   "D",
+   0.4,
+   "So send me your lecture, and I'll turn it into a story you'll actually remember!"
+  ],
+  [
+   "e1",
+   "N",
+   0.5,
+   "Simonides lost half a fee, and gained a whole new way to remember. Not a bad deal."
+  ],
+  [
+   "end",
+   "N",
+   0.5,
+   "Synaptic Recall. Turn your lectures into stories and Anki decks."
+  ]
+ ]
+}

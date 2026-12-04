@@ -1,0 +1,105 @@
+{
+ "title": "The Man Who Memorized Nonsense",
+ "voices": {
+  "N": "af_heart",
+  "D": "bm_george"
+ },
+ "lines": [
+  [
+   "h1",
+   "N",
+   0.35,
+   "In 1879, a German scientist spent months memorizing complete nonsense."
+  ],
+  [
+   "h2",
+   "N",
+   0.3,
+   "Dax. Bok. Yat."
+  ],
+  [
+   "h3",
+   "N",
+   0.25,
+   "Over two thousand syllables that meant absolutely nothing."
+  ],
+  [
+   "s1",
+   "N",
+   0.5,
+   "His name was Hermann Ebbinghaus, and he was his own test subject."
+  ],
+  [
+   "s2",
+   "N",
+   0.25,
+   "Nobody else volunteered. Shocking."
+  ],
+  [
+   "s3",
+   "N",
+   0.45,
+   "He'd learn a list, wait, then check how much was still there."
+  ],
+  [
+   "f1",
+   "N",
+   0.4,
+   "Twenty minutes later?"
+  ],
+  [
+   "f2",
+   "N",
+   0.35,
+   "Nearly half of it... gone."
+  ],
+  [
+   "f3",
+   "N",
+   0.4,
+   "A day later, even more. He drew it as a line diving off a cliff."
+  ],
+  [
+   "f4",
+   "N",
+   0.25,
+   "Today we call it the forgetting curve."
+  ],
+  [
+   "x1",
+   "N",
+   0.55,
+   "But he also found the way out. Every time he reviewed, the line fell a little slower."
+  ],
+  [
+   "x2",
+   "N",
+   0.3,
+   "Small reviews, spread out over days. That's spaced repetition, the idea behind flashcard apps like Anki."
+  ],
+  [
+   "d1",
+   "D",
+   0.4,
+   "Upload your lecture, and I'll turn it into an Anki deck. You just do the little reviews!"
+  ],
+  [
+   "e1",
+   "N",
+   0.5,
+   "Ebbinghaus memorized two thousand words of nonsense..."
+  ],
+  [
+   "e2",
+   "N",
+   0.3,
+   "so you'd never have to forget the ones that matter."
+  ],
+  [
+   "end",
+   "N",
+   0.5,
+   "Synaptic Recall. Turn your lectures into stories and Anki decks."
+  ]
+ ]
+}

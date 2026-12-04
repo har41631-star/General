@@ -1,0 +1,112 @@
+{
+ "title": "2 A.M.",
+ "voices": {
+  "N": "af_bella",
+  "D": "bm_george",
+  "P": "af_sky"
+ },
+ "lines": [
+  [
+   "h1",
+   "N",
+   0.35,
+   "It's two a.m. Priya's anatomy exam is at nine."
+  ],
+  [
+   "h2",
+   "N",
+   0.3,
+   "She's on slide twelve..."
+  ],
+  [
+   "h3",
+   "N",
+   0.4,
+   "of three hundred and forty."
+  ],
+  [
+   "p1",
+   "N",
+   0.6,
+   "Coffee number four. The words start swimming."
+  ],
+  [
+   "p2",
+   "N",
+   0.3,
+   "How many chambers does the heart have?"
+  ],
+  [
+   "p3",
+   "P",
+   0.35,
+   "Fourteen?"
+  ],
+  [
+   "p4",
+   "N",
+   0.6,
+   "Then she remembers her roommate's trick."
+  ],
+  [
+   "u1",
+   "N",
+   0.3,
+   "She drops the lecture into Synaptic Recall, and picks Story."
+  ],
+  [
+   "d1",
+   "D",
+   0.4,
+   "Ah, the heart! Let me tell you about a very busy little city."
+  ],
+  [
+   "c1",
+   "N",
+   0.45,
+   "Suddenly the heart is a city with four neighborhoods."
+  ],
+  [
+   "c2",
+   "N",
+   0.25,
+   "Red blood cells are delivery trucks, dropping off oxygen at every door."
+  ],
+  [
+   "c3",
+   "N",
+   0.45,
+   "Twenty minutes later, she isn't memorizing anymore. She gets it."
+  ],
+  [
+   "b1",
+   "N",
+   0.45,
+   "A quick run through the Anki deck, and bed by three. Not perfect, but way better than seven."
+  ],
+  [
+   "x1",
+   "N",
+   0.7,
+   "Nine a.m. Name the four chambers of the heart."
+  ],
+  [
+   "x2",
+   "N",
+   0.35,
+   "She can see the whole city."
+  ],
+  [
+   "e1",
+   "N",
+   0.5,
+   "Same lecture. Same night. Just a story, instead of a staring contest."
+  ],
+  [
+   "end",
+   "N",
+   0.5,
+   "Synaptic Recall. Turn your lectures into stories and Anki decks."
+  ]
+ ]
+}
